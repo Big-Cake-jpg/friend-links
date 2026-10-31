@@ -558,5 +558,13 @@
     "color": "#a07956",
     "blog": "CircleCrop Blog",
     "desc": "舟遥遥以轻飏，风飘飘而吹衣。"
+  },
+  {
+    "url": "https://cloveryan.com",
+    "avatar": "https://cloveryan.com/favicon.png",
+    "name": "Clover Yan",
+    "color": "#016630",
+    "blog": "Clover Yan 的小屋",
+    "desc": "生命是灰色的，理论之树常青。"
   }
 ]
